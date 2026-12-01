@@ -15,7 +15,7 @@ import Image from "next/image";
  * détecte que les noms tels quels dans le code, jamais assemblés.
  */
 const aspectClasses = {
-  card: "aspect-3/2",
+  card: "aspect-16/9",
   wide: "aspect-16/9",
   square: "aspect-square",
 };
