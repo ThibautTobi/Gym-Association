@@ -23,7 +23,7 @@ export default function ActivitiesPreview() {
 
           <h2
             id="activities-title"
-            className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl"
+            className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl text-primary"
           >
             Les cours collectifs et la gymnastique pour tous
           </h2>
@@ -53,7 +53,9 @@ export default function ActivitiesPreview() {
               />
 
               <div className="flex flex-1 flex-col p-6">
-                <h3 className="text-xl font-semibold">{activity.title}</h3>
+                <h3 className="text-xl font-semibold text-primary">
+                  {activity.title}
+                </h3>
 
                 <p className="mt-3 text-sm leading-6 text-muted-foreground">
                   {activity.shortDescription}

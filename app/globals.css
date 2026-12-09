@@ -31,7 +31,6 @@
  */
 
 :root {
-
   /* 
   
   Palette proposée
@@ -95,7 +94,7 @@ Pour garder une bonne lisibilité, les couleurs vives seront surtout utilisées 
   /* --color-secondary: #06b6d4; */
   /* --color-secondary-foreground: #ffffff; */
   /* --color-secondary: #25bfc0; */
-  --color-secondary: #06B6D4;
+  --color-secondary: #06b6d4;
   --color-secondary-foreground: #083f50;
 
   /*
@@ -114,10 +113,13 @@ Pour garder une bonne lisibilité, les couleurs vives seront surtout utilisées 
    */
 
   /* --color-accent: #10b981; */
+  /* --color-accent: #E83F83;  initial*/
+  /* --color-accent: #e72d78; */
+  --color-accent: #c72a6a;
+  /*  --color-accent-foreground: #F4C445; */
 
-  --color-accent: #E83F83;
-  --color-accent-foreground: #F4C445;
-
+  /* --color-accent: #c72a6a; */
+  --color-accent-foreground: #ffffff;
   /*
    * ==========================================================
    * ARRIÈRE-PLANS
@@ -147,8 +149,8 @@ Pour garder une bonne lisibilité, les couleurs vives seront surtout utilisées 
    */
 
   --color-muted: #f1f5f9;
-  --color-muted-foreground: #64748b;
-
+  /* --color-muted-foreground: #64748b; */
+  --color-muted-foreground: #475569;
   /*
    * ==========================================================
    * BORDURES ET ÉLÉMENTS D'INTERFACE
