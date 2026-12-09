@@ -170,7 +170,7 @@ export default function RegistrationForm() {
           ✓
         </div>
 
-        <h2 className="mt-5 text-2xl font-bold">
+        <h2 className="mt-5 text-2xl font-bold text-primary">
           Demande de séance d&apos;essai envoyée
         </h2>
 
@@ -244,14 +244,17 @@ export default function RegistrationForm() {
 
       {/* Informations personnelles */}
       <fieldset className="space-y-6 rounded-xl border bg-card p-6">
-        <legend className="px-2 text-xl font-semibold">
+        <legend className="px-2 text-xl font-semibold text-primary">
           Informations personnelles
         </legend>
 
         <div className="grid gap-6 sm:grid-cols-2">
           {/* Prénom */}
           <div>
-            <label htmlFor="firstName" className="block text-sm font-medium">
+            <label
+              htmlFor="firstName"
+              className="block text-sm font-medium text-primary"
+            >
               Prénom <span aria-hidden="true">*</span>
             </label>
 
@@ -280,7 +283,10 @@ export default function RegistrationForm() {
 
           {/* Nom */}
           <div>
-            <label htmlFor="lastName" className="block text-sm font-medium">
+            <label
+              htmlFor="lastName"
+              className="block text-sm font-medium text-primary"
+            >
               Nom <span aria-hidden="true">*</span>
             </label>
 
@@ -307,7 +313,10 @@ export default function RegistrationForm() {
 
           {/* Date de naissance */}
           <div>
-            <label htmlFor="birthDate" className="block text-sm font-medium">
+            <label
+              htmlFor="birthDate"
+              className="block text-sm font-medium text-primary"
+            >
               Date de naissance <span aria-hidden="true">*</span>
             </label>
 
@@ -336,7 +345,10 @@ export default function RegistrationForm() {
 
           {/* Téléphone */}
           <div>
-            <label htmlFor="phone" className="block text-sm font-medium">
+            <label
+              htmlFor="phone"
+              className="block text-sm font-medium text-primary"
+            >
               Téléphone <span aria-hidden="true">*</span>
             </label>
 
@@ -363,7 +375,10 @@ export default function RegistrationForm() {
 
           {/* Email */}
           <div className="sm:col-span-2">
-            <label htmlFor="email" className="block text-sm font-medium">
+            <label
+              htmlFor="email"
+              className="block text-sm font-medium text-primary"
+            >
               Adresse e-mail <span aria-hidden="true">*</span>
             </label>
 
@@ -392,14 +407,17 @@ export default function RegistrationForm() {
 
       {/* Activité */}
       <fieldset className="space-y-6 rounded-xl border bg-card p-6">
-        <legend className="px-2 text-xl font-semibold">
+        <legend className="px-2 text-xl font-semibold text-primary">
           Activité souhaitée pour la séance d&apos;essai
         </legend>
 
         <div className="grid gap-6 sm:grid-cols-2">
           {/* Activité */}
           <div>
-            <label htmlFor="activity" className="block text-sm font-medium">
+            <label
+              htmlFor="activity"
+              className="block text-sm font-medium text-primary"
+            >
               Activité <span aria-hidden="true">*</span>
             </label>
 
@@ -465,7 +483,10 @@ export default function RegistrationForm() {
 
       {/* Message */}
       <div>
-        <label htmlFor="message" className="block text-sm font-medium">
+        <label
+          htmlFor="message"
+          className="block text-sm font-medium text-primary"
+        >
           Message complémentaire
         </label>
 
@@ -507,7 +528,10 @@ export default function RegistrationForm() {
           />
 
           <div>
-            <label htmlFor="consent" className="text-sm font-medium leading-6">
+            <label
+              htmlFor="consent"
+              className="text-sm font-medium leading-6 text-primary"
+            >
               J&apos;accepte la politique de confidentialité{" "}
               <span aria-hidden="true">*</span>
             </label>
