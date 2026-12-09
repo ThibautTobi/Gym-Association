@@ -85,7 +85,7 @@ export default function RootLayout({
       <body className="min-h-screen">
         <div className="flex min-h-screen flex-col">
           <Header />
-{/* 
+          {/* 
 <WaveSeparator
         position="top"
         backgroundColor="transparent"
@@ -121,42 +121,40 @@ export default function RootLayout({
         <div className="w-full h-34"/>
         </WaveSeparator> */}
 
-
           <main id="main-content" className="flex-1">
             {children}
           </main>
 
-
-<WaveSeparator
-        position="top"
-        backgroundColor="transparent"
-        topPadding={0}
-        topLayers={[
-          {
-            color: "turquoise",
-            height: 120,
-            offsetY: 40,
-            opacity: 1,
-            phase: 0,
-          },
-          {
-            color: "pink",
-            height: 100,
-            offsetY: 60,
-            opacity: 1,
-            phase: 0,
-          },
-          {
-            color: "yellow",
-            height: 45,
-            offsetY: 95,
-            opacity: 1,
-            phase: 0,
-          },
-        ]}
-      >
-        <div className="w-full h-34"/>
-        </WaveSeparator>
+          <WaveSeparator
+            position="top"
+            backgroundColor="transparent"
+            topPadding={0}
+            topLayers={[
+              {
+                color: "turquoise",
+                height: 120,
+                offsetY: 40,
+                opacity: 1,
+                phase: 0,
+              },
+              {
+                color: "pink",
+                height: 100,
+                offsetY: 60,
+                opacity: 1,
+                phase: 0,
+              },
+              {
+                color: "yellow",
+                height: 45,
+                offsetY: 95,
+                opacity: 1,
+                phase: 0,
+              },
+            ]}
+          >
+            <div className="w-full h-34" />
+          </WaveSeparator>
 
           <Footer />
         </div>

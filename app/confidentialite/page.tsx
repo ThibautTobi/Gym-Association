@@ -20,7 +20,7 @@ export default function PrivacyPage() {
       <article className="py-16 sm:py-20">
         <div className="mx-auto max-w-3xl space-y-10 px-4 sm:px-6 lg:px-8">
           {/* Responsable du traitement */}
-          <section aria-labelledby="responsable-title">
+          {/* <section aria-labelledby="responsable-title">
             <h2 id="responsable-title" className="text-2xl font-bold">
               1. Responsable du traitement
             </h2>
@@ -37,7 +37,7 @@ export default function PrivacyPage() {
           </section>
 
           {/* Données collectées */}
-          <section aria-labelledby="donnees-title">
+          {/* <section aria-labelledby="donnees-title">
             <h2 id="donnees-title" className="text-2xl font-bold">
               2. Données personnelles collectées
             </h2>
@@ -63,10 +63,10 @@ export default function PrivacyPage() {
               doivent être collectées. Merci de ne pas transmettre
               d’informations sensibles dans les formulaires.
             </p>
-          </section>
+          </section> */}
 
           {/* Finalités */}
-          <section aria-labelledby="finalites-title">
+          {/* <section aria-labelledby="finalites-title">
             <h2 id="finalites-title" className="text-2xl font-bold">
               3. Utilisation des données
             </h2>
@@ -88,10 +88,10 @@ export default function PrivacyPage() {
               Les données ne doivent pas être utilisées à d’autres fins
               incompatibles avec celles annoncées lors de leur collecte.
             </p>
-          </section>
+          </section> */}
 
           {/* Base légale */}
-          <section aria-labelledby="base-legale-title">
+          {/* <section aria-labelledby="base-legale-title">
             <h2 id="base-legale-title" className="text-2xl font-bold">
               4. Base légale du traitement
             </h2>
@@ -103,10 +103,10 @@ export default function PrivacyPage() {
               autre base légale applicable. La base retenue doit être déterminée
               pour chaque formulaire et chaque usage.
             </p>
-          </section>
+          </section> */}
 
           {/* Prestataires et destinataires */}
-          <section aria-labelledby="destinataires-title">
+          {/* <section aria-labelledby="destinataires-title">
             <h2 id="destinataires-title" className="text-2xl font-bold">
               5. Destinataires des données
             </h2>
@@ -135,10 +135,10 @@ export default function PrivacyPage() {
               </a>
               .
             </p>
-          </section>
+          </section> */}
 
           {/* Durée de conservation */}
-          <section aria-labelledby="conservation-title">
+          {/* <section aria-labelledby="conservation-title">
             <h2 id="conservation-title" className="text-2xl font-bold">
               6. Durée de conservation
             </h2>
@@ -157,10 +157,10 @@ export default function PrivacyPage() {
               vérification des pratiques de l’association et des paramètres de
               Formspree].
             </p>
-          </section>
+          </section> */}
 
           {/* Droits des personnes */}
-          <section aria-labelledby="droits-title">
+          {/* <section aria-labelledby="droits-title">
             <h2 id="droits-title" className="text-2xl font-bold">
               7. Vos droits
             </h2>
@@ -198,10 +198,10 @@ export default function PrivacyPage() {
               </a>
               .
             </p>
-          </section>
+          </section> */}
 
           {/* Cookies */}
-          <section aria-labelledby="cookies-title">
+          {/* <section aria-labelledby="cookies-title">
             <h2 id="cookies-title" className="text-2xl font-bold">
               8. Cookies et traceurs
             </h2>
@@ -231,10 +231,10 @@ export default function PrivacyPage() {
               </a>
               .
             </p>
-          </section>
+          </section> */}
 
           {/* Sécurité */}
-          <section aria-labelledby="securite-title">
+          {/* <section aria-labelledby="securite-title">
             <h2 id="securite-title" className="text-2xl font-bold">
               9. Sécurité des données
             </h2>
@@ -246,10 +246,10 @@ export default function PrivacyPage() {
               divulgation. L’accès aux données doit être limité aux personnes
               qui en ont besoin.
             </p>
-          </section>
+          </section> */}
 
           {/* Mise à jour */}
-          <section aria-labelledby="mise-a-jour-title">
+          {/* <section aria-labelledby="mise-a-jour-title">
             <h2 id="mise-a-jour-title" className="text-2xl font-bold">
               10. Mise à jour de la politique
             </h2>
@@ -259,7 +259,7 @@ export default function PrivacyPage() {
               des formulaires ou des traitements de données. La date de dernière
               mise à jour devra être indiquée ici : [Date à compléter].
             </p>
-          </section>
+          </section> */}
         </div>
       </article>
     </>

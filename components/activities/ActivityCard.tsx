@@ -29,7 +29,9 @@ export default function ActivityCard({ activity }: ActivityCardProps) {
             introduit la liste. Les titres des cartes sont donc un niveau
             en dessous, ce qui garde une hiérarchie correcte.
           */}
-          <h3 className="text-xl font-semibold">{activity.title}</h3>
+          <h3 className="text-xl font-semibold text-primary">
+            {activity.title}
+          </h3>
 
           <p className="mt-3 text-sm leading-6 text-muted-foreground">
             {activity.shortDescription}
@@ -38,12 +40,12 @@ export default function ActivityCard({ activity }: ActivityCardProps) {
 
         <dl className="mt-6 space-y-2 text-sm">
           <div className="flex gap-2">
-            <dt className="font-semibold">Âge :</dt>
+            <dt className="font-semibold text-primary">Âge :</dt>
             <dd className="text-muted-foreground">{activity.ageRange}</dd>
           </div>
 
           <div className="flex gap-2">
-            <dt className="font-semibold">Niveau :</dt>
+            <dt className="font-semibold text-primary">Niveau :</dt>
             <dd className="text-muted-foreground">{activity.level}</dd>
           </div>
         </dl>

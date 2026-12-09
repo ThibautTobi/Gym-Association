@@ -151,7 +151,6 @@
 //   );
 // }
 
-
 import Link from "next/link";
 
 // import WaveDivider from "@/components/layout/WaveDivider";
@@ -164,7 +163,7 @@ import Link from "next/link";
  */
 
 const linkClass =
-  "text-white underline-offset-4 transition-opacity hover:underline focus-visible:underline focus-visible:outline-none";
+  "text-white underline-offset-4 transition-opacity hover:underline focus-visible:underline focus-visible:outline-none text-sm";
 
 export default function Footer() {
   return (

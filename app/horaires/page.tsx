@@ -53,7 +53,7 @@ export default function SchedulesPage() {
           <header className="mb-10">
             <h2
               id="schedule-title"
-              className="text-2xl font-bold tracking-tight sm:text-3xl"
+              className="text-2xl font-bold tracking-tight sm:text-3xl text-primary"
             >
               Nos créneaux de cours
             </h2>
@@ -91,7 +91,7 @@ export default function SchedulesPage() {
                   >
                     {/* En-tête de la journée */}
                     <header className="border-b bg-muted/50 px-5 py-4 sm:px-6">
-                      <h3 id={dayId} className="text-xl font-bold">
+                      <h3 id={dayId} className="text-xl font-bold text-primary">
                         {day}
                       </h3>
 
@@ -126,7 +126,7 @@ export default function SchedulesPage() {
                             return (
                               <article
                                 key={`${day}-break-${index}`}
-                                className="flex w-52 shrink-0 flex-col items-center justify-center rounded-xl border border-dashed bg-muted/50 p-5 text-center"
+                                className="flex w-52 shrink-0 flex-col items-center justify-center rounded-xl border border-dashed bg-muted/50 p-5 text-center text-primary"
                               >
                                 <span aria-hidden="true" className="text-2xl">
                                   ☕
@@ -158,18 +158,18 @@ export default function SchedulesPage() {
                               className="flex w-64 shrink-0 flex-col rounded-xl border bg-background p-5 transition-colors hover:border-primary/50"
                             >
                               {/* Horaire */}
-                              <p className="text-sm font-semibold text-primary">
+                              {/* <p className="text-sm font-semibold text-primary">
                                 Horaire
-                              </p>
+                              </p> */}
 
-                              <p className="mt-1 text-xl font-bold tracking-tight">
+                              <p className="mt-1 text-xl font-bold tracking-tight text-primary">
                                 {schedule.time}
                               </p>
 
                               <div className="my-4 border-t" />
 
                               {/* Activité */}
-                              <h4 className="text-lg font-semibold">
+                              <h4 className="text-lg font-semibold text-primary">
                                 {schedule.activity}
                               </h4>
 

@@ -21,7 +21,9 @@ export default function ContactPage() {
       <section className="py-16 sm:py-20">
         <div className="mx-auto grid max-w-6xl gap-12 px-4 sm:px-6 lg:grid-cols-3 lg:px-8">
           <div>
-            <h2 className="text-2xl font-bold">Parlons de votre projet</h2>
+            <h2 className="text-2xl font-bold text-primary">
+              Parlons de votre projet
+            </h2>
 
             <p className="mt-4 leading-7 text-muted-foreground">
               Notre équipe peut vous renseigner sur les activités, les horaires,
@@ -30,11 +32,11 @@ export default function ContactPage() {
 
             <div className="mt-8 space-y-6">
               <div>
-                <h3 className="font-semibold">E-mail</h3>
+                <h3 className="font-semibold text-primary">E-mail :</h3>
 
                 <a
                   href="mailto:gymnastique.vds@gmail.com"
-                  className="mt-2 inline-block text-sm text-primary hover:underline"
+                  className="mt-2 inline-block text-sm text-muted-foreground hover:underline"
                 >
                   gymnastique.vds@gmail.com
                 </a>

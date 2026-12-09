@@ -109,7 +109,7 @@ export default function RegistrationPage() {
           <div className="mb-10">
             <h2
               id="registration-form-title"
-              className="text-2xl font-bold sm:text-3xl"
+              className="text-2xl font-bold sm:text-3xl text-primary"
             >
               Demander une séance d&apos;essai
             </h2>
