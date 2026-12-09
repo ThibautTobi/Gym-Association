@@ -84,18 +84,21 @@ function Wave({ layer, edge }: { layer: WaveLayer; edge: "top" | "bottom" }) {
   const safeOpacity = Math.min(1, Math.max(0, opacity));
   const svgHeight = Math.max(1, height);
 
-const style: CSSProperties = {
-  position: "absolute",
-  top: edge === "top" ? `${offsetY}px` : undefined,
-  bottom: edge === "bottom" ? `${offsetY}px` : undefined,
-  left: 0,
-  right: 0,
-  width: "100%",
-  height: `${svgHeight}px`,
-  opacity: safeOpacity,
-  transform: flip ? "scaleY(-1)" : undefined,
-  transformOrigin: "center",
-};
+  const transforms: string[] = [];
+  if (offsetX !== 0) transforms.push(`translateX(${offsetX}px)`);
+  if (flip) transforms.push("scaleY(-1)");
+
+  const style: CSSProperties = {
+    position: "absolute",
+    top: edge === "top" ? `${offsetY}px` : undefined,
+    bottom: edge === "bottom" ? `${offsetY}px` : undefined,
+    left: -Math.abs(offsetX),
+    right: -Math.abs(offsetX),
+    height: `${svgHeight}px`,
+    opacity: safeOpacity,
+    transform: transforms.length ? transforms.join(" ") : undefined,
+    transformOrigin: "center",
+  };
 
   return (
     <svg
