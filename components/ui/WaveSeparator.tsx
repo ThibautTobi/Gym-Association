@@ -88,12 +88,14 @@ function Wave({ layer, edge }: { layer: WaveLayer; edge: "top" | "bottom" }) {
   if (offsetX !== 0) transforms.push(`translateX(${offsetX}px)`);
   if (flip) transforms.push("scaleY(-1)");
 
+  const overflow = Math.abs(offsetX);
+
   const style: CSSProperties = {
     position: "absolute",
     top: edge === "top" ? `${offsetY}px` : undefined,
     bottom: edge === "bottom" ? `${offsetY}px` : undefined,
-    left: -Math.abs(offsetX),
-    right: -Math.abs(offsetX),
+    left: -overflow,
+    width: `calc(100% + ${overflow * 2}px)`,
     height: `${svgHeight}px`,
     opacity: safeOpacity,
     transform: transforms.length ? transforms.join(" ") : undefined,
