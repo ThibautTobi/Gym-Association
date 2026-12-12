@@ -1,4 +1,7 @@
 import Link from "next/link";
+import Image from "next/image";
+
+import logo from "@/public/images/logo/gymnastique-val-de-saane-en-mouvement-transparent-2.webp";
 
 import DesktopNav from "@/components/layout/DesktopNav";
 import MobileNav from "@/components/layout/MobileNav";
@@ -22,7 +25,12 @@ export default function Header() {
           className="font-bold tracking-tight text-primary transition-colors duration-200 hover:text-accent"
           aria-label="Gym Val de Saâne - Accueil"
         >
-          Gym Val de Saâne
+          {/* Gym Val de Saâne */}
+          <Image
+            src={logo}
+            alt="Gym Val de Saâne - Accueil"
+            className="h-24 w-auto p-2"
+          />
         </Link>
 
         {/* Navigation desktop interactive */}
