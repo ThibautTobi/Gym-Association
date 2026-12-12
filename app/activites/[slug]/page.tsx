@@ -211,7 +211,9 @@ export default async function ActivityPage({ params }: ActivityPageProps) {
               className="rounded-xl border"
             />
 
-            <h2 className="mt-10 text-2xl font-bold">Présentation</h2>
+            <h2 className="mt-10 text-2xl font-bold text-primary">
+              Présentation
+            </h2>
 
             <p className="mt-5 leading-8 text-muted-foreground">
               {activity.description}
@@ -257,7 +259,7 @@ export default async function ActivityPage({ params }: ActivityPageProps) {
 
           {/* Informations principales */}
           <aside className="rounded-xl border bg-card p-6 shadow-sm lg:self-start">
-            <h2 className="text-lg font-semibold">Informations</h2>
+            <h2 className="text-lg font-semibold text-primary">Informations</h2>
 
             <dl className="mt-5 space-y-5 text-sm">
               <div className="grid grid-cols-[2.25rem_minmax(0,1fr)] items-start gap-x-3">
@@ -300,7 +302,7 @@ export default async function ActivityPage({ params }: ActivityPageProps) {
         className="bg-muted py-16 sm:py-20"
       >
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
-          <h2 id="benefits-title" className="text-2xl font-bold">
+          <h2 id="benefits-title" className="text-2xl font-bold text-primary">
             Les bénéfices de cette activité
           </h2>
 

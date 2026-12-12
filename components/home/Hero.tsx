@@ -34,7 +34,7 @@ export default function Hero() {
       <div className="mx-auto grid min-h-130 max-w-7xl items-center gap-10 px-4 py-20 sm:px-6 lg:grid-cols-2 lg:px-8 lg:py-28">
         {/* Contenu textuel */}
         <div className="max-w-2xl">
-          <p className="mb-4 text-m font-bold uppercase tracking-[0.2em] text-white">
+          <p className="mb-4 text-sm font-bold uppercase tracking-[0.2em] text-primary-foreground">
             Association sportive
           </p>
 
@@ -53,14 +53,14 @@ export default function Hero() {
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <Link
               href="/activites"
-              className="inline-flex min-h-11 items-center justify-center rounded-md bg-[#047857] px-6 py-3 font-semibold text-white transition-colors hover:bg-[#065f46] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary focus-visible:ring-offset-2"
+              className="inline-flex min-h-11 items-center justify-center rounded-md bg-white px-6 py-3 font-semibold text-primary transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary focus-visible:ring-offset-2"
             >
               Découvrir nos activités
             </Link>
 
             <Link
               href="/essai"
-              className="inline-flex min-h-11 items-center justify-center rounded-md border border-primary-foreground/40 px-6 py-3 font-semibold text-primary-foreground transition-colors hover:bg-primary-foreground/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-foreground"
+              className="inline-flex min-h-11 items-center justify-center rounded-md px-6 py-3 font-semibold text-primary bg-white transition-colors hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-foreground"
             >
               Séance d&apos;essai gratuite
             </Link>

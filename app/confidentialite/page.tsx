@@ -1,5 +1,5 @@
 ﻿import type { Metadata } from "next";
-import Link from "next/link";
+//import Link from "next/link";
 
 import PageIntro from "@/components/sections/PageIntro";
 
@@ -181,7 +181,7 @@ export default function PrivacyPage() {
           </section>
 
           {/* Responsable du traitement */}
-          <section aria-labelledby="responsable-title">
+          {/* <section aria-labelledby="responsable-title">
             <h2 id="responsable-title" className="text-2xl font-bold">
               1. Responsable du traitement
             </h2>
@@ -199,7 +199,7 @@ export default function PrivacyPage() {
           </section>
 
           {/* Données collectées */}
-          <section aria-labelledby="donnees-title">
+          {/* <section aria-labelledby="donnees-title">
             <h2 id="donnees-title" className="text-2xl font-bold">
               2. Données personnelles collectées
             </h2>
@@ -258,10 +258,10 @@ export default function PrivacyPage() {
               message des informations sensibles ou des informations
               personnelles qui ne sont pas nécessaires à leur demande.
             </p>
-          </section>
+          </section> */}
 
           {/* Finalités */}
-          <section aria-labelledby="finalites-title">
+          {/* <section aria-labelledby="finalites-title">
             <h2 id="finalites-title" className="text-2xl font-bold">
               3. Finalités des traitements
             </h2>
@@ -294,10 +294,10 @@ export default function PrivacyPage() {
               incompatibles avec celles pour lesquelles elles ont été
               recueillies.
             </p>
-          </section>
+          </section> */}
 
           {/* Base légale */}
-          <section aria-labelledby="base-legale-title">
+          {/* <section aria-labelledby="base-legale-title">
             <h2 id="base-legale-title" className="text-2xl font-bold">
               4. Base juridique des traitements
             </h2>
@@ -328,10 +328,10 @@ export default function PrivacyPage() {
               juridique retenue pour chaque formulaire et adapter, si
               nécessaire, le libellé de la case à cocher.
             </p>
-          </section>
+          </section> */}
 
-          {/* Destinataires et prestataires */}
-          <section aria-labelledby="destinataires-title">
+          {/* Prestataires et destinataires */}
+          {/* <section aria-labelledby="destinataires-title">
             <h2 id="destinataires-title" className="text-2xl font-bold">
               5. Destinataires et prestataires
             </h2>
@@ -392,10 +392,10 @@ export default function PrivacyPage() {
               hors de l&rsquo;Union européenne et les garanties applicables
               auprès des prestataires Formspree et Vercel.
             </p>
-          </section>
+          </section> */}
 
-          {/* Conservation */}
-          <section aria-labelledby="conservation-title">
+          {/* Durée de conservation */}
+          {/* <section aria-labelledby="conservation-title">
             <h2 id="conservation-title" className="text-2xl font-bold">
               6. Durée de conservation des données
             </h2>
@@ -415,24 +415,10 @@ export default function PrivacyPage() {
               éventuelles durées de conservation appliquées par les
               prestataires.
             </p>
+          </section> */}
 
-            <ul className="mt-4 list-inside list-disc space-y-2 leading-7 text-muted-foreground">
-              <li>
-                Formulaire de contact : [Durée de conservation à définir].
-              </li>
-              <li>
-                Demande de séance d&rsquo;essai : [Durée de conservation à
-                définir].
-              </li>
-              <li>
-                Données conservées par les prestataires : [Modalités à vérifier
-                dans les paramètres et conditions des services utilisés].
-              </li>
-            </ul>
-          </section>
-
-          {/* Droits */}
-          <section aria-labelledby="droits-title">
+          {/* Droits des personnes */}
+          {/* <section aria-labelledby="droits-title">
             <h2 id="droits-title" className="text-2xl font-bold">
               7. Vos droits sur vos données personnelles
             </h2>
@@ -485,10 +471,10 @@ export default function PrivacyPage() {
                 Consulter la procédure de réclamation de la CNIL
               </a>
             </p>
-          </section>
+          </section> */}
 
           {/* Cookies */}
-          <section aria-labelledby="cookies-title">
+          {/* <section aria-labelledby="cookies-title">
             <h2 id="cookies-title" className="text-2xl font-bold">
               8. Cookies et autres traceurs
             </h2>
@@ -523,10 +509,10 @@ export default function PrivacyPage() {
                 Comprendre les règles de la CNIL sur les cookies et traceurs
               </a>
             </p>
-          </section>
+          </section> */}
 
           {/* Sécurité */}
-          <section aria-labelledby="securite-title">
+          {/* <section aria-labelledby="securite-title">
             <h2 id="securite-title" className="text-2xl font-bold">
               9. Sécurité des données
             </h2>
@@ -544,10 +530,10 @@ export default function PrivacyPage() {
               une sécurité absolue, les visiteurs sont invités à ne pas
               communiquer d&rsquo;informations sensibles dans les formulaires.
             </p>
-          </section>
+          </section> */}
 
           {/* Mise à jour */}
-          <section aria-labelledby="mise-a-jour-title">
+          {/* <section aria-labelledby="mise-a-jour-title">
             <h2 id="mise-a-jour-title" className="text-2xl font-bold">
               10. Mise à jour de la politique de confidentialité
             </h2>
@@ -557,37 +543,7 @@ export default function PrivacyPage() {
               site, des formulaires, des prestataires ou des traitements de
               données personnelles.
             </p>
-
-            <p className="mt-4 leading-7 text-muted-foreground">
-              Dernière mise à jour : {PRIVACY_CONTACT.lastUpdated}.
-            </p>
-          </section>
-
-          {/* Navigation complémentaire */}
-          <section
-            aria-labelledby="informations-complementaires-title"
-            className="border-t pt-8"
-          >
-            <h2
-              id="informations-complementaires-title"
-              className="text-xl font-semibold"
-            >
-              Informations complémentaires
-            </h2>
-
-            <p className="mt-3 leading-7 text-muted-foreground">
-              Pour en savoir plus sur l&rsquo;association et les informations
-              relatives à l&rsquo;édition du site, consultez également les
-              mentions légales.
-            </p>
-
-            <Link
-              href="/mentions-legales"
-              className="mt-3 inline-flex font-medium text-primary underline underline-offset-4"
-            >
-              Consulter les mentions légales
-            </Link>
-          </section>
+          </section> */}
         </div>
       </article>
     </>

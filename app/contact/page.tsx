@@ -142,7 +142,7 @@ export default function ContactPage() {
         <div className="mx-auto grid max-w-6xl gap-12 px-4 sm:px-6 lg:grid-cols-3 lg:px-8">
           {/* Informations de contact */}
           <div>
-            <h2 id="contact-section-title" className="text-2xl font-bold">
+            <h2 className="text-2xl font-bold text-primary">
               Parlons de votre projet
             </h2>
 
@@ -154,11 +154,11 @@ export default function ContactPage() {
             <div className="mt-8 space-y-6">
               {/* Adresse e-mail */}
               <div>
-                <h3 className="font-semibold">E-mail</h3>
+                <h3 className="font-semibold text-primary">E-mail :</h3>
 
                 <a
-                  href={`mailto:${CONTACT_EMAIL}`}
-                  className="mt-2 inline-block text-sm text-primary hover:underline"
+                  href="mailto:gymnastique.vds@gmail.com"
+                  className="mt-2 inline-block text-sm text-muted-foreground hover:underline"
                 >
                   {CONTACT_EMAIL}
                 </a>
@@ -166,7 +166,7 @@ export default function ContactPage() {
 
               {/* Lieu de pratique de la saison actuelle */}
               <div>
-                <h3 className="font-semibold">
+                <h3 className="font-semibold text-primary">
                   Lieu des activités — saison {CURRENT_SEASON.label}
                 </h3>
 

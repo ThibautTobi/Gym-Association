@@ -6,7 +6,7 @@ export default function RegistrationCTA() {
       <div className="mx-auto max-w-5xl px-4 text-center sm:px-6 lg:px-8">
         <h2
           id="registration-title"
-          className="text-3xl font-bold tracking-tight sm:text-4xl"
+          className="text-3xl font-bold tracking-tight sm:text-4xl text-primary"
         >
           Envie de nous rejoindre ?
         </h2>

@@ -33,15 +33,14 @@ export default function ActivityCard({
       {/* Informations principales */}
       <div className="flex flex-1 flex-col p-6">
         <div>
-          {/* Identification des services externes */}
-          {activity.isExternal && (
-            <span className="mb-3 inline-flex w-fit items-center rounded-full border border-primary/20 bg-primary/5 px-3 py-1 text-xs font-semibold text-primary">
-              Service externe
-            </span>
-          )}
-
-          {/* Titre de l'activité */}
-          <h3 className="text-xl font-semibold">{activity.title}</h3>
+          {/*
+            h3 : la page "Activités" contient déjà un h2 (masqué) qui
+            introduit la liste. Les titres des cartes sont donc un niveau
+            en dessous, ce qui garde une hiérarchie correcte.
+          */}
+          <h3 className="text-xl font-semibold text-primary">
+            {activity.title}
+          </h3>
 
           {/* Description courte */}
           <p className="mt-3 text-sm leading-6 text-muted-foreground">
@@ -51,15 +50,13 @@ export default function ActivityCard({
 
         {/* Informations complémentaires */}
         <dl className="mt-6 space-y-2 text-sm">
-          <div className="flex items-start gap-2">
-            <dt className="shrink-0 font-semibold">Âge :</dt>
-
+          <div className="flex gap-2">
+            <dt className="font-semibold text-primary">Âge :</dt>
             <dd className="text-muted-foreground">{activity.ageRange}</dd>
           </div>
 
-          <div className="flex items-start gap-2">
-            <dt className="shrink-0 font-semibold">Niveau :</dt>
-
+          <div className="flex gap-2">
+            <dt className="font-semibold text-primary">Niveau :</dt>
             <dd className="text-muted-foreground">{activity.level}</dd>
           </div>
         </dl>

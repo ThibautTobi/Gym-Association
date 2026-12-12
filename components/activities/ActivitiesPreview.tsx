@@ -28,7 +28,7 @@ export default function ActivitiesPreview() {
 
           <h2
             id="activities-title"
-            className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl"
+            className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl text-primary"
           >
             Des activités sportives pour tous
           </h2>
@@ -55,15 +55,9 @@ export default function ActivitiesPreview() {
 
               {/* Contenu de la carte */}
               <div className="flex flex-1 flex-col p-6">
-                {/* Badge affiché uniquement pour les services externes */}
-                {activity.isExternal && (
-                  <span className="mb-3 inline-flex w-fit items-center rounded-full border border-primary/20 bg-primary/5 px-3 py-1 text-xs font-semibold text-primary">
-                    Service externe
-                  </span>
-                )}
-
-                {/* Titre de l'activité */}
-                <h3 className="text-xl font-semibold">{activity.title}</h3>
+                <h3 className="text-xl font-semibold text-primary">
+                  {activity.title}
+                </h3>
 
                 {/* Description courte */}
                 <p className="mt-3 text-sm leading-6 text-muted-foreground">

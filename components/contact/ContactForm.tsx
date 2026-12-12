@@ -176,7 +176,9 @@ export default function ContactForm() {
           ✓
         </div>
 
-        <h2 className="mt-5 text-2xl font-bold">Message envoyé avec succès</h2>
+        <h2 className="mt-5 text-2xl font-bold text-primary">
+          Message envoyé avec succès
+        </h2>
 
         <p className="mx-auto mt-3 max-w-xl text-muted-foreground">
           Merci pour votre message. L&apos;association en a bien pris
@@ -246,7 +248,10 @@ export default function ContactForm() {
       <div className="grid gap-6 sm:grid-cols-2">
         {/* Prénom */}
         <div>
-          <label htmlFor="firstName" className="block text-sm font-medium">
+          <label
+            htmlFor="firstName"
+            className="block text-sm font-medium text-primary"
+          >
             Prénom
           </label>
 
@@ -273,7 +278,10 @@ export default function ContactForm() {
 
         {/* Nom */}
         <div>
-          <label htmlFor="lastName" className="block text-sm font-medium">
+          <label
+            htmlFor="lastName"
+            className="block text-sm font-medium text-primary"
+          >
             Nom
           </label>
 
@@ -304,7 +312,10 @@ export default function ContactForm() {
       {/* ------------------------------------------------------------ */}
 
       <div>
-        <label htmlFor="email" className="block text-sm font-medium">
+        <label
+          htmlFor="email"
+          className="block text-sm font-medium text-primary"
+        >
           Adresse e-mail
         </label>
 
@@ -334,7 +345,10 @@ export default function ContactForm() {
       {/* ------------------------------------------------------------ */}
 
       <div>
-        <label htmlFor="subject" className="block text-sm font-medium">
+        <label
+          htmlFor="subject"
+          className="block text-sm font-medium text-primary"
+        >
           Sujet
         </label>
 
@@ -363,7 +377,10 @@ export default function ContactForm() {
       {/* ------------------------------------------------------------ */}
 
       <div>
-        <label htmlFor="message" className="block text-sm font-medium">
+        <label
+          htmlFor="message"
+          className="block text-sm font-medium text-primary"
+        >
           Message
         </label>
 

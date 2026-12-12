@@ -171,7 +171,9 @@ export default function ValuesPage() {
                 key={value.title}
                 className="rounded-xl border bg-card p-6 shadow-sm"
               >
-                <h3 className="text-xl font-semibold">{value.title}</h3>
+                <h3 className="text-xl font-semibold text-primary">
+                  {value.title}
+                </h3>
 
                 <p className="mt-4 leading-7 text-muted-foreground">
                   {value.description}

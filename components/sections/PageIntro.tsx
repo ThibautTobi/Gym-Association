@@ -33,7 +33,7 @@ export default function PageIntro({
 
         <h1
           id="page-title"
-          className="mt-3 max-w-3xl text-4xl font-bold tracking-tight sm:text-5xl"
+          className="mt-3 max-w-3xl text-4xl font-bold tracking-tight sm:text-5xl text-primary"
         >
           {title}
         </h1>

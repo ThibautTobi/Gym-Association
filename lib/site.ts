@@ -127,7 +127,8 @@ export const CURRENT_SEASON = {
 export const CURRENT_VENUE = {
   season: "2026-2027",
 
-  name: "Salle du foyer rural",
+  // name: "Salle du foyer rural",
+  name: "Salle ( ancienne salle de la Forge )",
 
   streetAddress: "11 route de la Forge",
 

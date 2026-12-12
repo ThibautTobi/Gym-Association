@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 
 import "./globals.css";
+import WaveSeparator from "@/components/ui/WaveSeparator";
 
 import Footer from "@/components/layout/Footer";
 import Header from "@/components/layout/Header";
@@ -159,6 +160,37 @@ export default function RootLayout({ children }: RootLayoutProps) {
           <main id="main-content" className="flex-1">
             {children}
           </main>
+
+          <WaveSeparator
+            position="top"
+            backgroundColor="transparent"
+            topPadding={0}
+            topLayers={[
+              {
+                color: "turquoise",
+                height: 120,
+                offsetY: 40,
+                opacity: 1,
+                phase: 0,
+              },
+              {
+                color: "pink",
+                height: 100,
+                offsetY: 60,
+                opacity: 1,
+                phase: 0,
+              },
+              {
+                color: "yellow",
+                height: 45,
+                offsetY: 95,
+                opacity: 1,
+                phase: 0,
+              },
+            ]}
+          >
+            <div className="w-full h-34" />
+          </WaveSeparator>
 
           <Footer />
         </div>
