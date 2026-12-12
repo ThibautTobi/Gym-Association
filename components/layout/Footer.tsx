@@ -168,10 +168,6 @@ const linkClass =
 export default function Footer() {
   return (
     <footer className="relative bg-primary text-white">
-      {/* Vague : la partie "page" reprend la couleur de fond du site */}
-      {/* <WaveDivider position="top" fillClassName="text-background" /> */}
-
-      {/* Padding haut = hauteur de la vague pour ne pas la chevaucher */}
       <div className="mx-auto grid max-w-7xl gap-10 px-4 pb-12 pt-24 sm:px-6 sm:pt-32 md:grid-cols-2 lg:grid-cols-4 lg:px-8 lg:pt-40">
         {/* Présentation */}
         <div>
@@ -256,8 +252,8 @@ export default function Footer() {
         </div>
       </div>
 
-      {/* Copyright (sans trait de séparation) */}
-      <div className="mx-auto flex max-w-7xl flex-col gap-3 px-4 pb-8 text-sm text-white sm:px-6 md:flex-row md:items-center md:justify-between lg:px-8">
+      {/* Copyright */}
+      <div className="mx-auto max-w-7xl px-4 pb-8 text-center text-sm text-white sm:px-6 lg:px-8">
         <p>
           © {new Date().getFullYear()} Gym&apos;Association. Tous droits
           réservés.
