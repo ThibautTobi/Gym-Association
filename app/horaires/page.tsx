@@ -216,7 +216,7 @@ export default function SchedulesPage() {
 
           {/* Lieu de pratique de la saison actuelle */}
           <div className="mb-8 rounded-xl border bg-muted/30 p-5">
-            <h3 className="font-semibold">
+            <h3 className="font-semibold text-primary">
               Lieu des activités — saison {CURRENT_SEASON.label}
             </h3>
 

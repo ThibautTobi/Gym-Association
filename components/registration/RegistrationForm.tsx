@@ -450,7 +450,10 @@ export default function RegistrationForm() {
 
           {/* Niveau */}
           <div>
-            <label htmlFor="level" className="block text-sm font-medium">
+            <label
+              htmlFor="level"
+              className="block text-sm font-medium text-primary"
+            >
               Niveau <span aria-hidden="true">*</span>
             </label>
 
