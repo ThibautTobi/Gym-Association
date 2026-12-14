@@ -33,6 +33,10 @@ export const metadata: Metadata = {
     template: `%s | ${SITE_NAME}`,
   },
 
+  verification: {
+    google: "HMCG1K1Mv_YRPyyG9ULRtbNPWGazwPfuUJMo3byPSJU",
+  },
+
   description: SITE_DESCRIPTION,
 
   applicationName: SITE_NAME,
